@@ -1,0 +1,20 @@
+sequenceDiagram
+    participant user
+    participant browser
+        
+    user-->>browser: Note Page https://studies.cs.helsinki.fi/exampleapp/notes
+    browser-->>user: Loads Note page with Form Field
+
+    user-->>browser: Input data into Form Field
+    browser-->>user: Displays the user input
+    
+    user-->>browser: Save button clicked
+    browser-->>user: Sends user input to server
+
+    Note left of browser: The browser sends the user's note to the server via HTTP POST creating no less than 5 HTTP requests
+
+    browser-->>user: Reloads the Notes page with new note
+
+    Note left of browser: The reload caused three more HTTP requests:style sheet (main.css), the JavaScript code (main.js), and raw data (data.json)
+
+    user-->>browser: New note is confirmed

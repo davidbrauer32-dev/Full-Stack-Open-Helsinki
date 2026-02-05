@@ -1,0 +1,16 @@
+sequenceDiagram
+    participant user
+    participant browser
+        
+    user-->>browser: Single page app Note Page https://studies.cs.helsinki.fi/exampleapp/spa
+    browser-->>user: Loads Single page app Notes page with form field
+
+    user-->>browser: Inputs data into Form Field
+    browser-->>user: Displays the user input
+    
+    user-->>browser: Save button clicked
+
+    Note left of browser: The form has no action or method attributes to define how and where to send the input data, only 1 request sent
+
+    browser-->>user: Reloads the Notes page with new note
+    user-->>browser: New note is confirmed

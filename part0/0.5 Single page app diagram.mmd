@@ -1,0 +1,11 @@
+sequenceDiagram
+    participant user
+    participant browser
+        
+    user-->>browser: Starts the browser
+    browser-->>user: Displays startup / home page
+
+    user-->>browser: Enters https://studies.cs.helsinki.fi/exampleapp/spa
+    browser-->>user: Loads Single page app Notes page
+
+    Note right of user: The page is now ready for the user's input
